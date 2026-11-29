@@ -73,7 +73,7 @@ services:
     restart: unless-stopped
 
   redis:
-    image: redis:7.4-alpine@sha256:c5d34a98396a4775e223c74e929162c35c5a2182901ba26b50ade939941ce14b
+    image: redis:8.12-alpine@sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
     # The password lives in a config file, not on the command line (visible in ps).
     command: ["redis-server", "/run/secrets/redis_conf"]
     secrets: [redis_conf, redis_password]
